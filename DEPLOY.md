@@ -42,7 +42,7 @@
      - **Build Command**: `npm run build`
      - **Output Directory**: `dist`
      - **Environment Variables**:
-       - `VITE_SERVER_URL` = `https://tictactoe-server.onrender.com`
+       - `VITE_SERVER_URL` = `https://x-0_server.onrender.com`
    - คลิก "Deploy"
    - รอ deploy สำเร็จ จะได้ URL เช่น `https://tictactoe-game.vercel.app`
 
